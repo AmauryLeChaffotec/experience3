@@ -1,0 +1,31 @@
+# Local environment and OS noise
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Generated logs
+*.log
+
+# Training data and model artifacts
+/corpus/
+/llm/data/
+/llm/out/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Downloaded reference library kept local, not republished in the public repo
+/Agents & Tools/
+/Data/
+/multimodaux/
+/Post-training/
+/Pretraining/
+/Reasoning/
+/Safety & Interpretability/
+/Systems/

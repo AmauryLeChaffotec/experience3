@@ -1,0 +1,7 @@
+# Toutes deja installees sur cette machine
+torch>=2.9          # avec CUDA (torch 2.9.1+cu126)
+tokenizers>=0.22
+numpy>=2.0
+tqdm
+datasets>=4.0       # uniquement pour prepare_sft.py
+triton-windows<3.6  # optionnel : torch.compile sous Windows (la version doit suivre torch)
